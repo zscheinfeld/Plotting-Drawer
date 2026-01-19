@@ -1,0 +1,5 @@
+{
+  "name": "PlotterPattern Studio",
+  "description": "A professional tool for generating pen plotter patterns with customizable fills, radial patterns, and multi-color alternating lines.",
+  "requestFramePermissions": []
+}
